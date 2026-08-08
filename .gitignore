@@ -1,0 +1,13 @@
+# Dependencias pesadas
+node_modules/
+
+# Archivos de distribución / compilación de TypeScript
+dist/
+
+# Variables de entorno y contraseñas (¡Importante!)
+.env
+
+# Archivos y carpetas del sistema / editor
+.DS_Store
+.vscode/
+*.log
